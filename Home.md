@@ -1,6 +1,6 @@
 Welcome to the Eels wiki!
 
-What is Eels!
+# What is Eels! ?
 
 The Eels! (meta)compiler is intended to supersede the aging duo lex/flex + yacc/bison
 
