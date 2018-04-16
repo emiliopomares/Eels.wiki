@@ -20,4 +20,51 @@ additional flags:
 
 -nomain:  will not produce a main function in myLanguage.cpp, if you intend to compile this as a library. If used in conjunction with the -build flag, a static library will be produced
 
+# What does a .eels file look like
+
+The Eels! compiler does not require two separate files for lexical and grammar parsing.
+
+This is a sample code for a very simple integer calculator:
+
+`Integer := 0-9+`
+
+`addition := expression "+" expression`
+
+`substraction := expression "-" expression`
+
+`expression := Integer || addition || substraction || "(" expression ")"`
+
+`program := expression*`
+
+`root<-program`
+
+`on Integer {`
+
+  `$$.int_value = .parseInt()`
+
+`}`
+
+`on addition {`
+
+  `$$.int_value = .int_value + .int_value`
+
+`}`
+
+`on substraction {`
+
+  `$$.int_value = .int_value - .int_value`
+
+`}`
+
+`on expression {`
+
+ `if(#<4) {`
+   `$$.int_value = .int_value`
+ `}`
+ `if(#==4) {`
+   `$$.int_value = .int_value`
+ `}`
+ `out << "Expression value: " << $$.int_value`
+
+`}`
 
