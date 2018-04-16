@@ -40,19 +40,19 @@ This is a sample code for a very simple integer calculator:
 
 `on Integer {`
 
-  `$$.int_value = .parseInt()`
+  `$$.int_value = $1.parseInt()`
 
 `}`
 
 `on addition {`
 
-  `$$.int_value = .int_value + .int_value`
+  `$$.int_value = $1.int_value + $3.int_value`
 
 `}`
 
 `on substraction {`
 
-  `$$.int_value = .int_value - .int_value`
+  `$$.int_value = $1.int_value - $3.int_value`
 
 `}`
 
