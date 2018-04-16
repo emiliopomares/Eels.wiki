@@ -59,10 +59,10 @@ This is a sample code for a very simple integer calculator:
 `on expression {`
 
  `if(#<4) {`
-   `$$.int_value = .int_value`
+   `$$.int_value = $1.int_value`
  `}`
  `if(#==4) {`
-   `$$.int_value = .int_value`
+   `$$.int_value = $2.int_value`
  `}`
  `out << "Expression value: " << $$.int_value`
 
